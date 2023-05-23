@@ -1,6 +1,6 @@
 You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3Aclosed+release) to find a list of all the docs releases.
 
-Below is a summary list, you can click the subheading to go to the release details, including all commits.
+Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
 
