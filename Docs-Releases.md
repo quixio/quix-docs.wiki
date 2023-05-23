@@ -6,33 +6,41 @@ Below is a summary list, you can click the release heading to go to the release 
 
 **[Docs Release 2023-05-004 (23 May 2023)](https://github.com/quixio/quix-docs/pull/158)**
 
-- Real-time Machine Learning (ML) pipelines tutorial.
-- Real-time Machine Learning (ML) predictions tutorial.
-- Updated security policy.
-- Other small updates and fixes.
+* Real-time Machine Learning (ML) pipelines tutorial.
+* Real-time Machine Learning (ML) predictions tutorial.
+* Updated security policy.
+* Other small updates and fixes.
 
 **[Docs Release 2023-05-003 (19 May 2023)](https://github.com/quixio/quix-docs/pull/156)**
 
-- Adds code to support PostHog metrics.
+* Adds code to support PostHog metrics.
 
 **[Docs Release 2023-05-002 (19 May 2023)](https://github.com/quixio/quix-docs/pull/154)**
 
-- General small fixes and updates
+* General small fixes and updates
 
 **[Docs Release 2023-05-001 (16 May 2023)](https://github.com/quixio/quix-docs/pull/149)**
 
-- Fixed "What is Quix?" link on landing page
+* Fixed "What is Quix?" link on landing page
 
 **[Docs Release 2023-04-003 (10 May 2023)](https://github.com/quixio/quix-docs/pull/140)**
 
-- Rewrite "What is Quix?"
-- Change Library Items to Code Samples
-- Improvements to Contribution Guides
+* Rewrite "What is Quix?"
+* Change Library Items to Code Samples
+* Improvements to Contribution Guides
 
 **[Docs Release 2023-04-002 (20 April 2023)](https://github.com/quixio/quix-docs/pull/131)**
 
-- Pointing to quix-samples instead of quix-library
-- Pointing to Quix Companion App instead of Quix Tracker
+* Pointing to quix-samples instead of quix-library
+* Pointing to Quix Companion App instead of Quix Tracker
+
+**[Docs Release 2023-04-001 (12 April 2023)](https://github.com/quixio/quix-docs/pull/126)**
+
+* Redirect from docs.quix.io -> quix.io/docs
+* Link Fixes
+* Added social metadata plugin
+* Connector pages that reference images will now have the images displayed
+* Many updates and fixes to QuixStreams and Platform docs
 
 
 
