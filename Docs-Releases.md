@@ -4,6 +4,16 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-06-001 (01 Jun 2023)](https://github.com/quixio/quix-docs/pull/164)**                                                                                                                                             
+                                                                                                                                                                                                                                       
+* Update landing page                                                                                                                                                                                                                  
+* Update tutorials landing page                                                                                                                                                                                                        
+* Docs now point at forum rather than Slack                                                                                                                                                                                            
+* Update copyright year                                                                                                                                                                                                                
+* Update event detection tutorial                                                                                                                                                                                                      
+* Add PostHog cookie                                                                                                                                                                                                                   
+* Adds cookie management link in footer 
+
 **[Docs Release 2023-05-004 (23 May 2023)](https://github.com/quixio/quix-docs/pull/158)**
 
 * Real-time Machine Learning (ML) pipelines tutorial.
