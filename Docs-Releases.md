@@ -4,6 +4,16 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-06-002 (12 Jun 2023)](https://github.com/quixio/quix-docs/pull/172)**                                                                                                                                             
+
+* Add custom `dockerfile` for event detection tutorial
+* Add "view in GitHub" feature
+* Add/fix PostHog support
+* Add/fix HotJar support
+* Add page feedback
+* Remove legacy files (Helm folder)
+* Update MLOps topic, and add to TOC
+
 **[Docs Release 2023-06-001 (01 Jun 2023)](https://github.com/quixio/quix-docs/pull/164)**                                                                                                                                             
                                                                                                                                                                                                                                        
 * Update landing page                                                                                                                                                                                                                  
