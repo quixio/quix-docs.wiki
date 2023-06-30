@@ -4,6 +4,18 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-06-003 (30 Jun 2023)](https://github.com/quixio/quix-docs/pull/176)**                                                                                                                                             
+
+* Adds copy code button
+* Adds new Quickstart
+* Adds new Quix Tour
+* Adds new How-To for ingesting CSV
+* Updated "How to connect to Quix" and renamed it to "Ingest data".
+* SDK Token is now streaming token
+* Updated landing page
+* Turns "Definitions" into a Glossary
+* Other minor improvements
+
 **[Docs Release 2023-06-002 (12 Jun 2023)](https://github.com/quixio/quix-docs/pull/172)**                                                                                                                                             
 
 * Add custom `dockerfile` for event detection tutorial
