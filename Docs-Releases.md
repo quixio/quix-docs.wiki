@@ -4,6 +4,10 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-07-001 (04 Jul 2023)](https://github.com/quixio/quix-docs/pull/177)**                                                                                                                                             
+
+* Adds MATLAB and Simulink tutorial
+
 **[Docs Release 2023-06-003 (30 Jun 2023)](https://github.com/quixio/quix-docs/pull/176)**                                                                                                                                             
 
 * Adds copy code button
