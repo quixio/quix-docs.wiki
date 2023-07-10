@@ -4,6 +4,12 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-07-002 (10 Jul 2023)](https://github.com/quixio/quix-docs/pull/182)**                                                                                                                                             
+
+* Updates and fixes image processing tutorial
+* Fixes footer issue that occurred when viewing short content
+* Adds a Confluent Cloud how to
+
 **[Docs Release 2023-07-001 (04 Jul 2023)](https://github.com/quixio/quix-docs/pull/177)**                                                                                                                                             
 
 * Adds MATLAB and Simulink tutorial
