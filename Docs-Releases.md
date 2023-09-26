@@ -4,6 +4,16 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-09-001 (26 Sep 2023)](https://github.com/quixio/quix-docs/pull/187)**
+
+* **Significant updates** and additions for new workflow
+* "Changes" topic contains summary of recent significant changes
+* Image processing tutorial update
+* Sentiment analysis tutorials update
+* Updated glossary
+* New how-tos
+* "What is Quix?" significant update
+
 **[Docs Release 2023-07-002 (10 Jul 2023)](https://github.com/quixio/quix-docs/pull/182)**                                                                                                                                             
 
 * Updates and fixes image processing tutorial
