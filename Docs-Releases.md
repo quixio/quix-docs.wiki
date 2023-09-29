@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-09-002 (29 Sep 2023)](https://github.com/quixio/quix-docs/pull/189)**
+
+* Bug fixes and updates to image processing and sentiment analysis tutorials
+* Add ungated experiences to docs landing pages
+* Make Quickstart higher on navbar
+* General updates and fixes
+
 **[Docs Release 2023-09-001 (26 Sep 2023)](https://github.com/quixio/quix-docs/pull/187)**
 
 * **Significant updates** and additions for new workflow
