@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-10-001 (11 Oct 2023)](https://github.com/quixio/quix-docs/pull/192)**
+
+* Restructure API section to remove duplicated content
+* Clean up / update Streaming Reader and Streaming Writer API docs
+* Tweaks to landing page
+* Call out to Redpanda and Confluent Cloud from tech used sections
+
 **[Docs Release 2023-09-002 (29 Sep 2023)](https://github.com/quixio/quix-docs/pull/189)**
 
 * Bug fixes and updates to image processing and sentiment analysis tutorials
