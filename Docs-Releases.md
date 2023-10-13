@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-10-002 (13 Oct 2023)](https://github.com/quixio/quix-docs/pull/195)**
+
+* Simplify landing page
+* Simplify tutorials landing page
+* Rename tutorial to match template projects
+* Minor fixes (links, formatting)
+
 **[Docs Release 2023-10-001 (11 Oct 2023)](https://github.com/quixio/quix-docs/pull/192)**
 
 * Restructure API section to remove duplicated content
