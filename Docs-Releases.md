@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-10-003 (18 Oct 2023)](https://github.com/quixio/quix-docs/pull/199)**
+
+* Adds improved social card design
+* Adds create environment how-to
+* Updates computer vision tutorial
+* Updates chat sentiment analysis tutorial
+
 **[Docs Release 2023-10-002 (13 Oct 2023)](https://github.com/quixio/quix-docs/pull/195)**
 
 * Simplify landing page
