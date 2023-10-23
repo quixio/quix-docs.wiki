@@ -4,6 +4,11 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-10-005 (23 Oct 2023)](https://github.com/quixio/quix-docs/pull/207)**
+
+* Adds videos to computer vision tutorial
+* Tutorial branch should not be protected
+
 **[Docs Release 2023-10-004 (19 Oct 2023)](https://github.com/quixio/quix-docs/pull/203)**
 
 * Fixes social cards
