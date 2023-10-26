@@ -4,6 +4,11 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-10-006 (26 Oct 2023)](https://github.com/quixio/quix-docs/pull/210)**
+
+* Updates broker settings
+* Adds state management how-to
+
 **[Docs Release 2023-10-005 (23 Oct 2023)](https://github.com/quixio/quix-docs/pull/207)**
 
 * Adds videos to computer vision tutorial
