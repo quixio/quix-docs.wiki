@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-11-001 (07 Nov 2023)](https://github.com/quixio/quix-docs/pull/214)**
+
+* New information architecture
+* Removes redundant image files
+* New directory structure
+* Remove redundant content
+
 **[Docs Release 2023-10-007 (30 Oct 2023)](https://github.com/quixio/quix-docs/pull/212)**
 
 * Adds how-to on generating events from time series values
