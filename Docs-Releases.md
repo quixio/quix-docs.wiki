@@ -4,6 +4,15 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-11-002 (09 Nov 2023)](https://github.com/quixio/quix-docs/pull/222)**
+
+* Quix Streams docs point to `release/v0.5` branch
+* Updates ISO status
+* Add project templates page
+* Update tutorials landing page to emphasize project templates
+* Updates product terminology usage
+* Adds more redirects
+
 **[Docs Release 2023-11-001 (07 Nov 2023)](https://github.com/quixio/quix-docs/pull/214)**
 
 * New information architecture
