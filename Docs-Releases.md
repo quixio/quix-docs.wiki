@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-11-003 (17 Nov 2023)](https://github.com/quixio/quix-docs/pull/227)**
+
+* Services now use quix.io, rather than quix.ai domain
+* Adds product changelog (`CHANGELOG.md`)
+* Adds internal docs processes document (`DOCS-INTERNAL.md`)
+* For help, point users to Quix Community (Slack), not forum
+
 **[Docs Release 2023-11-002 (09 Nov 2023)](https://github.com/quixio/quix-docs/pull/222)**
 
 * Quix Streams docs point to `release/v0.5` branch
