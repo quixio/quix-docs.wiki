@@ -4,6 +4,11 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-11-004 (28 Nov 2023)](https://github.com/quixio/quix-docs/pull/230)**
+
+* Adds tutorial for clickstream project template
+* Adds docs for both v0.5+ and v2.0+ of Quix Streams
+
 **[Docs Release 2023-11-003 (17 Nov 2023)](https://github.com/quixio/quix-docs/pull/227)**
 
 * Services now use quix.io, rather than quix.ai domain
