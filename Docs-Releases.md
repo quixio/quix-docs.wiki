@@ -4,6 +4,10 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2023-12-001 (6 Dec 2023)](https://github.com/quixio/quix-docs/pull/232)**
+
+* Adds tutorial for predictive maintenance project template
+
 **[Docs Release 2023-11-004 (28 Nov 2023)](https://github.com/quixio/quix-docs/pull/230)**
 
 * Adds tutorial for clickstream project template
