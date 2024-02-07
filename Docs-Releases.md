@@ -4,6 +4,14 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-02-001 (7 Feb 2024)](https://github.com/quixio/quix-docs/pull/250)**
+
+* Adds vectorization tutorial
+* Updates copyright year
+* SEO for Python stream processing
+* Updated product changelog
+* Fix broken banner image in Quix Streams v2 imported README
+
 **[Docs Release 2023-12-001 (6 Dec 2023)](https://github.com/quixio/quix-docs/pull/232)**
 
 * Adds tutorial for predictive maintenance project template
