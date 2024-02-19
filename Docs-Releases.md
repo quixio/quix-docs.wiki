@@ -4,6 +4,14 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-02-003 (19 Feb 2024)](https://github.com/quixio/quix-docs/pull/258)**
+
+* Adds InfluxDB alerting tutorial
+* New pages for clone project and fork project
+* Update tutorials to reference clone project topic
+* More SEO for "What is Quix?" topic
+* Add alerting guide in InfluxDB section
+
 **[Docs Release 2024-02-002 (13 Feb 2024)](https://github.com/quixio/quix-docs/pull/253)**
 
 * Reworks InfluxDB quickstart - adds two transforms using Quix Streams v2
