@@ -11,7 +11,9 @@ Below is a summary list, you can click the release heading to go to the release 
 * Update Quix Tour to use Quix Streams v2
 * Update "integrate data" section to use Quix Streams v2
 * Update state management topic for Quix Streams v2
-* Update Glossary
+* Move connectors to top level for greater visibility
+* Move Quix Streams higher up the nav
+* Minor: update Glossary
 
 **[Docs Release 2024-02-003 (19 Feb 2024)](https://github.com/quixio/quix-docs/pull/258)**
 
