@@ -4,6 +4,15 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-03-001 (04 Mar 2024)](https://github.com/quixio/quix-docs/pull/272)**
+
+* Remove Quix Streams v0.5 docs
+* Update Quickstart to use Quix Streams v2
+* Update Quix Tour to use Quix Streams v2
+* Update "integrate data" section to use Quix Streams v2
+* Update state management topic for Quix Streams v2
+* Update Glossary
+
 **[Docs Release 2024-02-003 (19 Feb 2024)](https://github.com/quixio/quix-docs/pull/258)**
 
 * Adds InfluxDB alerting tutorial
