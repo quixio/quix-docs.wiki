@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-03-002 (06 Mar 2024)](https://github.com/quixio/quix-docs/pull/275)**
+
+* Adds Quix Cloud overview
+* Adds "Why stream processing?" topic
+* Adds "What is Kafka?" topic
+* Remove Favicon background
+
 **[Docs Release 2024-03-001 (04 Mar 2024)](https://github.com/quixio/quix-docs/pull/272)**
 
 * Remove Quix Streams v0.5 docs
