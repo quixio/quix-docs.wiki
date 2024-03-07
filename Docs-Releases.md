@@ -4,6 +4,10 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-03-003 (07 Mar 2024)](https://github.com/quixio/quix-docs/pull/278)**
+
+* Fixes various issues with the ingest data from CSV file page.
+
 **[Docs Release 2024-03-002 (06 Mar 2024)](https://github.com/quixio/quix-docs/pull/275)**
 
 * Adds Quix Cloud overview
