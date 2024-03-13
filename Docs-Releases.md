@@ -24,6 +24,7 @@ Below is a summary list, you can click the release heading to go to the release 
 * Update state management topic for Quix Streams v2
 * Move connectors to top level for greater visibility
 * Move Quix Streams higher up the nav
+* Add Migrate InfluxDB v2 to v3 tutorial
 * Minor: update Glossary
 
 **[Docs Release 2024-02-003 (19 Feb 2024)](https://github.com/quixio/quix-docs/pull/258)**
