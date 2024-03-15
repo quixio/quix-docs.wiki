@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-03-004 (15 Mar 2024)](https://github.com/quixio/quix-docs/pull/285)**
+
+* Simplify event detection and alerting tutorial and improve code
+* Disabled old tutorials and tutorials based on templates that do not use Quix Streams v2
+* Added InfluxDB migration guide
+* Added Quix as Kapacitor replacement topic
+
 **[Docs Release 2024-03-003 (07 Mar 2024)](https://github.com/quixio/quix-docs/pull/278)**
 
 * Fixes various issues with the ingest data from CSV file page.
