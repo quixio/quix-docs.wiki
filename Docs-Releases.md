@@ -4,6 +4,16 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-03-005 (27 Mar 2024)](https://github.com/quixio/quix-docs/pull/290)**
+
+* Update InfluxDB quickstart
+* Update code examples to latest version of Quix Streams
+* Replace Quix to JSON conversion with MessagePack to JSON
+* Fix favicon (white background when not focused)
+* Star us on GitHub now points to Quix Streams, not docs repo, and opens in new tab
+* Try for free opens in new tab
+* Adds metadata title and description for overview topics
+
 **[Docs Release 2024-03-004 (15 Mar 2024)](https://github.com/quixio/quix-docs/pull/285)**
 
 * Simplify event detection and alerting tutorial and improve code
