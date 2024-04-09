@@ -4,6 +4,18 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-04-001 (09 Apr 2024)](https://github.com/quixio/quix-docs/pull/296)**
+
+* Updates for latest version of Quix Streams
+  * Update InfluxDB Quickstart and other docs as connectors moved to latest version of Quix Streams
+* Use navigation sections
+* Adds new Quix CLI tutorial
+* Adds concepts section
+* Restructure for command-line first approach
+  * Move Quix Quickstart and Quix Tour to Cloud section
+  * Move get started content to knowledge base
+  * Adds new Install / Quickstart / Tutorial for Quix Streams on the command line
+
 **[Docs Release 2024-03-005 (27 Mar 2024)](https://github.com/quixio/quix-docs/pull/290)**
 
 * Update InfluxDB quickstart
