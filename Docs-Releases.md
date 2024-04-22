@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-04-002 (22 Apr 2024)](https://github.com/quixio/quix-docs/pull/305)**
+
+* Update predictive maintenance tutorial and add back into sidebar
+* Give Quix CLI its own section in the sidebar
+* Improve social card
+* Add extended CLI tutorial
+
 **[Docs Release 2024-04-001 (09 Apr 2024)](https://github.com/quixio/quix-docs/pull/296)**
 
 * Updates for latest version of Quix Streams
