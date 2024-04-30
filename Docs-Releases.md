@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-04-003 (30 Apr 2024)](https://github.com/quixio/quix-docs/pull/310)**
+
+* Adds docs on opening service ports
+* Adds new tutorial for Quix CLI
+* Restructures Quix CLI material
+* Updates Quix CLI reference guide
+
 **[Docs Release 2024-04-002 (22 Apr 2024)](https://github.com/quixio/quix-docs/pull/305)**
 
 * Update predictive maintenance tutorial and add back into sidebar
