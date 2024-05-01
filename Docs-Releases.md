@@ -4,6 +4,10 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-001 (01 May 2024)](https://github.com/quixio/quix-docs/pull/312)**
+
+* Update docs on how to deploy an application to include "latest and pinned" version feature. Also includes updated screenshots, tips, and using the Quix CLI.
+
 **[Docs Release 2024-04-003 (30 Apr 2024)](https://github.com/quixio/quix-docs/pull/310)**
 
 * Adds docs on opening service ports
