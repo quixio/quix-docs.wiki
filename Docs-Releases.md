@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-002 (03 May 2024)](https://github.com/quixio/quix-docs/pull/315)**
+
+* Slight change to nav order: put Quix Streams at higher level than CLI
+* Rename Tutorial to Quickstart in "Get started" section
+* Expand streaming concepts section
+* Note that reducing partitions not possible without recreating the topic
+
 **[Docs Release 2024-05-001 (01 May 2024)](https://github.com/quixio/quix-docs/pull/312)**
 
 * Update docs on how to deploy an application to include "latest and pinned" version feature. Also includes updated screenshots, tips, and using the Quix CLI.
