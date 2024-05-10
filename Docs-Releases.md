@@ -4,6 +4,14 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-003 (10 May 2024)](https://github.com/quixio/quix-docs/pull/327)**
+
+* Adds metadata to docs pages for partner tech
+* Adds docs on handling large messages through compression
+* Adds docs page on using Quix CLI with GitHub Actions
+* Adds danger banner to *every* page in **outdated** tutorials
+* Fixes build script issue with `mshicks` GitHub Action
+
 **[Docs Release 2024-05-002 (03 May 2024)](https://github.com/quixio/quix-docs/pull/315)**
 
 * Slight change to nav order: put Quix Streams at higher level than CLI
