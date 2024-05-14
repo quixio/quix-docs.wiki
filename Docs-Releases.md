@@ -4,6 +4,13 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-004 (14 May 2024)](https://github.com/quixio/quix-docs/pull/334)**
+
+* Update to writing style guide
+* Warning banners for tutorials
+* Warning banners for CLI
+* Improvements to CLI template tutorial
+
 **[Docs Release 2024-05-003 (10 May 2024)](https://github.com/quixio/quix-docs/pull/327)**
 
 * Adds metadata to docs pages for partner tech
