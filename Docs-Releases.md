@@ -4,6 +4,15 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-005 (16 May 2024)](https://github.com/quixio/quix-docs/pull/339)**
+
+* Update changelog
+* Fix tip box rendering in Aiven docs
+* Update CLI commands as `quix local deploy` replaced by `quix local pipeline`
+* Add preprequisites to make sure users have both CLI and Quix Streams installed and updated
+* Change Quix Streams minimum version in examples to 2.4.2
+* Move CLI Quickstart to CLI section of docs
+
 **[Docs Release 2024-05-004 (14 May 2024)](https://github.com/quixio/quix-docs/pull/334)**
 
 * Update to writing style guide
