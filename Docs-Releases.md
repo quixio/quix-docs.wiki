@@ -4,6 +4,14 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-006 (20 May 2024)](https://github.com/quixio/quix-docs/pull/347)**
+
+* Adds Redis and Postgres to Integrations section
+* Adds info on how to deal with broker address error
+* Twilio connector no longer available
+* Data and streaming services option has been removed for new users
+* Updates CLI template tutorial to use new `quix local pipeline up/down` commands
+
 **[Docs Release 2024-05-005 (16 May 2024)](https://github.com/quixio/quix-docs/pull/339)**
 
 * Update changelog
