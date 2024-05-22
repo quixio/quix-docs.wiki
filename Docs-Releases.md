@@ -4,6 +4,15 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-007 (22 May 2024)](https://github.com/quixio/quix-docs/pull/354)**
+
+* Adds artificial intelligence
+* Removes references to binary data in APIs and SDK
+* Remove cloud option on welcome page to force local-first approach
+* Remove "Try for free" button to force local-first approach
+* Make sure instructions on installing Quix Streams are more prominently displayed
+* Adds docs page on installing Quix Streams in Quix Cloud
+
 **[Docs Release 2024-05-006 (20 May 2024)](https://github.com/quixio/quix-docs/pull/347)**
 
 * Adds Redis and Postgres to Integrations section
