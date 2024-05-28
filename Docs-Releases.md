@@ -4,6 +4,15 @@ Below is a summary list, you can click the release heading to go to the release 
 
 ----
 
+**[Docs Release 2024-05-008 (28 May 2024)](https://github.com/quixio/quix-docs/pull/358)**
+
+* Updates CLI Overview text
+* Updates CLI Quickstart
+* Removes build a pipeline tutorial for CLI as duplicated new CLI Quickstart
+* Updates Quix Quickstart to be a Cloud Quickstart
+* Updates Quix Tour and rename to Quix Cloud Tour
+* Adds new Vector Databases section
+
 **[Docs Release 2024-05-007 (22 May 2024)](https://github.com/quixio/quix-docs/pull/354)**
 
 * Adds artificial intelligence
