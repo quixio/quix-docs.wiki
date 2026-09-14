@@ -3,6 +3,16 @@ You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3
 Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
+**[Docs Release 2026-09-001 (14 Sep 2026)](https://github.com/quixio/quix-docs/pull/565)**
+
+* Updates imported Quix Streams docs to v3.26.0
+* Adds a State TTL cookbook page with practical per-write expiry patterns (dedup filter, short-lived lookup cache, rolling counter, keep-alive refresh, emit-on-toggle-or-expiry, status-encoded-in-key with `group_by`)
+* Expands Stateful Processing with the guide to enabling TTL on an existing populated store: `legacy_records_ttl`, the decision table at the first TTL write, which clock migrated records expire against, mixed-version consumer groups and rollback, and what the logs show during a backfill
+* Documents the TTL operator levers (`ttl_changelog_tombstones`, `ttl_rollback`, `ttl_force_flip`, `max_evictions_per_flush`, `legacy_backfill_chunk_size`) and the RocksDB block cache (`block_cache_size`)
+* Adds the Quix TS Data Lake sink query-performance parameters: virtual partition columns (a `~` prefix in `hive_columns`), per-file column statistics (`stats_columns`), `sort_column`, and Parquet row-group sizing (`row_group_rows`)
+* Adds PostgreSQL sink `on_conflict_do_nothing` for dropping duplicate or replayed rows at the database instead of raising
+* Updates Quix Streams API reference
+
 **[Docs Release 2026-06-002 (12 Jun 2026)](https://github.com/quixio/quix-docs/pull/554)**
 
 * Updates imported Quix Streams docs to v3.24.0
