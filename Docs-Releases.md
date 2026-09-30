@@ -3,6 +3,15 @@ You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3
 Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
+**[Docs Release 2026-09-002 (30 Sep 2026)](https://github.com/quixio/quix-docs/pull/573)**
+
+* Updates imported Quix Streams docs to v3.27.0
+* Adds session windows to Windowing: `session_window()` groups each key's events into sessions separated by an inactivity gap, with both closing strategies (`.final("key")` / `.final("partition")`), `.current()` and `on_late`
+* Adds the `join_lookup` grace period for late configuration to Joins: `LookupBuffer(grace_ms=..., is_resolved=...)` holds a record until its configuration arrives, or resolves it through `on_timeout` at the deadline
+* Adds the MySQL CDC Lite Source connector page (streaming-only binlog change capture, `pip install quixstreams[mysql]`)
+* Adds four Quix Streams connector pages to the Quix Connectors nav: MySQL CDC Lite Source, plus MQTT Source, Quix TS Data Lake Sink and Stream Timeout Tracker, which were published but not linked
+* Updates Quix Streams API reference
+
 **[Docs Release 2026-09-001 (14 Sep 2026)](https://github.com/quixio/quix-docs/pull/565)**
 
 * Updates imported Quix Streams docs to v3.26.0
