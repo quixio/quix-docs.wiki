@@ -3,6 +3,13 @@ You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3
 Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
+**[Docs Release 2026-10-002 (15 Oct 2026)](https://github.com/quixio/quix-docs/pull/578)**
+
+* Updates imported Quix Streams docs to v3.28.1
+* Renames the MA Streaming Open Data page under Advanced to FIA Open Data (`advanced/fia-open-data.html`): `FIAOpenDataDeserializer` in `quixstreams.models.serializers.fia_open_data`, with a "Renamed in v3.28.1" note; the former `MAStreamingDeserializer` import path still works and emits a `DeprecationWarning`; the old URL `advanced/ma-streaming-open-data.html` no longer resolves
+* Renames the Serialization Formats section to FIA Open Data
+* Updates Quix Streams API reference
+
 **[Docs Release 2026-10-001 (15 Oct 2026)](https://github.com/quixio/quix-docs/pull/577)**
 
 * Updates imported Quix Streams docs to v3.28.0
