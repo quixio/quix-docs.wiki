@@ -3,6 +3,14 @@ You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3
 Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
+**[Docs Release 2026-10-001 (15 Oct 2026)](https://github.com/quixio/quix-docs/pull/577)**
+
+* Updates imported Quix Streams docs to v3.28.0
+* Adds the MA Streaming Open Data page under Advanced: `MAStreamingDeserializer` decodes MA Streaming Open Data v1 packets (ATLAS / McLaren Applied telemetry) into flat rows for sample-bearing packets and tagged-union records for the rest, with packet-type and signal filtering, `build_table` projections, resolving `data_format_identifier` parameter names from `DataFormatDefinition` packets (seeded from the `Essentials.<datasource>` topic), custom OEM packet types and how to regenerate the bindings
+* Adds an MA Streaming Open Data section to Serialization Formats (quickstart, filtering, the two output shapes, driving the filter from environment variables)
+* Expands the Quix TS Data Lake Sink page for the Arrow rewrite: column-wise Arrow writes (NULL instead of NaN for omitted fields, no stray `__index_level_0__` column), the table's registered location taking precedence over the configured prefix, per-topic source registration (`GET /tables/{name}/sources`), `stats_columns` recorded on the table, and the query API notification (`query_api_url`, `query_api_auth_token`)
+* Updates Quix Streams API reference
+
 **[Docs Release 2026-09-002 (30 Sep 2026)](https://github.com/quixio/quix-docs/pull/573)**
 
 * Updates imported Quix Streams docs to v3.27.0
