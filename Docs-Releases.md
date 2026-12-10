@@ -3,6 +3,17 @@ You can use [this link](https://github.com/quixio/quix-docs/pulls?q=is%3Apr+is%3
 Below is a summary list, you can click the release heading to go to the release details, including all commits.
 
 ----
+**[Docs Release 2026-12-001 (9 Dec 2026)](https://github.com/quixio/quix-docs/pull/589)**
+
+* Updates imported Quix Streams docs to v3.28.2
+* Adds the sections "Slow or shared state storage" and "Backfills and TTL" to Stateful Processing (`advanced/stateful-processing.html`): the TTL sweep time limit (`max_sweep_duration`), the RocksDB compaction controls (`max_background_jobs`, `rocksdict_options_callback`), and what the checkpoint commit timing logs show
+* Corrects the `max_evictions_per_flush` default in State TTL to 150,000 per store partition
+* Documents that `on_producer_error` also receives Kafka delivery errors for messages produced from a `StreamingDataFrame`, together with the `Row` that failed
+* Documents that `bytes` lookup keys are decoded as UTF-8 in the Quix Configuration Service lookup join
+* Documents that the CSV Source and CSV Sink preserve line breaks inside quoted fields, and that the Amazon S3 Source follows every S3 listing page
+* Fixes typos in the file source pages, the Kafka Replicator Source page and the solar farm tutorial
+* Updates Quix Streams API reference
+
 **[Docs Release 2026-10-002 (15 Oct 2026)](https://github.com/quixio/quix-docs/pull/578)**
 
 * Updates imported Quix Streams docs to v3.28.1
